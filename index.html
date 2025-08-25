@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+  <script src="./script.js"></script>
+  <style>
+  body {
+    background: linear-gradient(135deg, #ae33d0, #d44ce3);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Center both together */
+    align-items: center;
+    height: 100vh;
+  }
+  .wrapper {
+    display: flex;
+    align-items: stretch; /* Both same height */
+    border-radius: 15px;
+    overflow: hidden; /* Remove gap */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  }
+  .todo-image {
+    width: 400px;
+    height: auto;
+    display: block;
+  }
+  .todo-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+  }
+  #taskInput {
+    width: 70%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+  .btn-add {
+    background: #28a745;
+    color: white;
+    border-radius: 50%;
+    padding: 10px 15px;
+    border: none;
+    margin-left: 10px;
+    transition: 0.3s;
+  }
+  .btn-add:hover {
+    background: #218838;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    font-size: 18px;
+  }
+  .task-text {
+    flex: 1;
+    margin-left: 10px;
+  }
+  .icons i {
+    margin-left: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+  }
+  .icons i:hover {
+    color: yellow;
+  }
+  .icons .fa-trash:hover {
+    color: red;
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .wrapper {
+      flex-direction: column;
+    }
+    .todo-image {
+      width: 100%;
+    }
+    .todo-container {
+      width: 100%;
+    }
+  }
+</style>
+
+<body>
+  <div class="wrapper">
+    <img src="to.png" alt="To-Do Illustration" class="todo-image">
+    <div class="todo-container">
+      <div class="text-center mb-3">
+        <input type="text" placeholder="Enter a task..." id="taskInput">
+        <button onclick="addTask()" class="btn-add">
+          <i class="fa fa-plus"></i>
+        </button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+</body>
+
+
+  
+</body>
+</html>
